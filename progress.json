@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T07:43:56.003Z",
+  "generated_at": "2026-11-26T06:44:09.750Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -635,6 +635,19 @@
       "last_pushed_at": "2026-11-20T07:43:55.159Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:122": {
+      "kind": "problem",
+      "id": "122",
+      "title": "Policy Gradient with REINFORCE",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/122",
+      "path": "problems/0122-policy-gradient-with-reinforce",
+      "first_solved_at": "2026-11-26T06:44:08.799Z",
+      "last_pushed_at": "2026-11-26T06:44:08.799Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
