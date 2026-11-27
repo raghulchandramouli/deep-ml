@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T07:01:01.525Z",
+  "generated_at": "2026-11-27T15:54:41.291Z",
   "items": {
     "problem:411": {
       "kind": "problem",
@@ -674,6 +674,19 @@
       "last_pushed_at": "2026-11-26T07:01:00.857Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:225": {
+      "kind": "problem",
+      "id": "225",
+      "title": "KL Divergence Estimator for GRPO",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/225",
+      "path": "problems/0225-kl-divergence-estimator-for-grpo",
+      "first_solved_at": "2026-11-27T15:54:40.510Z",
+      "last_pushed_at": "2026-11-27T15:54:40.510Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
